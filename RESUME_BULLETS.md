@@ -1,6 +1,6 @@
 # LedgerCore resume draft
 
-**Stack:** Python, SQLite, HTTP, GitHub Actions. **Target role:** FinTech Engineer. **GitHub URL:** pending public repository creation.
+**Stack:** Python, SQLite, HTTP, GitHub Actions. **Target role:** FinTech Engineer. **GitHub URL:** https://github.com/kiran797979/ledgercore.
 
 ```latex
 \item Built a simulated double-entry wallet ledger with atomic SQLite transfers, integer-cent validation, idempotency keys, overdraft checks, and account/journal reconciliation.
